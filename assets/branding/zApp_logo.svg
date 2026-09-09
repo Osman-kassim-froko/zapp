@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background subtle gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+
+    <!-- Cash-flow gradient for the Z glyph -->
+    <linearGradient id="zGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#6366F1" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle App Icon Base (GitHub/Pinterest Style Badge) -->
+  <rect x="32" y="32" width="448" height="448" rx="112" fill="url(#bgGrad)"/>
+
+  <!-- Stylized Flowing "Z" Monogram -->
+  <g filter="url(#glow)">
+    <path 
+      d="M 148 168 
+         C 148 152, 160 140, 176 140 
+         L 328 140 
+         C 350 140, 364 164, 350 182 
+         L 214 332 
+         L 336 332 
+         C 352 332, 364 344, 364 360 
+         C 364 376, 352 388, 336 388 
+         L 184 388 
+         C 162 388, 148 364, 162 346 
+         L 298 196 
+         L 176 196 
+         C 160 196, 148 184, 148 168 Z" 
+      fill="url(#zGrad)" 
+    />
+    <!-- Accent Flow Node -->
+    <circle cx="352" cy="168" r="14" fill="#38BDF8" />
+    <circle cx="160" cy="360" r="14" fill="#10B981" />
+  </g>
+</svg>
